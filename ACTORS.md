@@ -15,8 +15,8 @@
 | [第 6 页](directory/0006.md) | 明里つむぎ → 栄川乃亜 |
 | [第 7 页](directory/0007.md) | 宍戸里帆 → 実浜みき |
 | [第 8 页](directory/0008.md) | 時田萌々 → 天沢ゆきね |
-| [第 9 页](directory/0009.md) | 天沢りん → 小鳥遊ももえ |
-| [第 10 页](directory/0010.md) | 小鳥遊りか → 伊藤舞雪 |
+| [第 9 页](directory/0009.md) | 天沢りん → 小鳥遊りか |
+| [第 10 页](directory/0010.md) | 小泉玖美 → 伊藤舞雪 |
 | [第 11 页](directory/0011.md) | 伊月まどか → 早坂ひめ |
 | [第 12 页](directory/0012.md) | 早川瀬里奈 → Avery Cristy |
 | [第 13 页](directory/0013.md) | Azul Hermosa → Rikako Katayama |
