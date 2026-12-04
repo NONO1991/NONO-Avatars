@@ -1,7 +1,7 @@
 <!-- NONO-ACTOR-DIRECTORY:1 -->
 # 演员姓名目录
 
-2,072 个演员姓名 · 2,224 张头像 · 3 个分享集合
+2,073 个演员姓名 · 2,225 张头像 · 3 个分享集合
 
 按演员姓名排序，选择姓名所在范围，再点击分享编号查看图片。不同分享编号及同名头像分别保留。
 
@@ -18,9 +18,9 @@
 | [第 9 页](directory/0009.md) | 天音りおん → 小梅えな |
 | [第 10 页](directory/0010.md) | 小牧七菜 → 伊東紅 |
 | [第 11 页](directory/0011.md) | 伊東沙蘭 → 月野ゆりね |
-| [第 12 页](directory/0012.md) | 月雲よる → Ariana Van X |
-| [第 13 页](directory/0013.md) | Ashby Winter → Rae Lil Black |
-| [第 14 页](directory/0014.md) | RARA → わか菜ほの |
+| [第 12 页](directory/0012.md) | 月雲よる → Ariana Cortez |
+| [第 13 页](directory/0013.md) | Ariana Van X → Quinn Saint |
+| [第 14 页](directory/0014.md) | Rae Lil Black → わか菜ほの |
 
 [返回仓库说明](README.md)
 
