@@ -1,7 +1,7 @@
 <!-- NONO-ACTOR-DIRECTORY:1 -->
 # 演员姓名目录
 
-2,071 个演员姓名 · 2,223 张头像 · 3 个分享集合
+2,072 个演员姓名 · 2,224 张头像 · 3 个分享集合
 
 按演员姓名排序，选择姓名所在范围，再点击分享编号查看图片。不同分享编号及同名头像分别保留。
 
@@ -9,18 +9,18 @@
 | --- | --- |
 | [第 1 页](directory/0001.md) | 阿部乃みく → 彩奈リナ |
 | [第 2 页](directory/0002.md) | 彩葉みおり → 兒玉七海 |
-| [第 3 页](directory/0003.md) | 二代目乱田舞 → 弘中優 |
-| [第 4 页](directory/0004.md) | 虹村ゆみ → 葵百合香 |
-| [第 5 页](directory/0005.md) | 葵千恵 → 糸井瑠花 |
-| [第 6 页](directory/0006.md) | 糸矢めい → 日向かえで |
-| [第 7 页](directory/0007.md) | 日向ゆら → 辻みいな |
-| [第 8 页](directory/0008.md) | 辻めあり → 天音りおん |
-| [第 9 页](directory/0009.md) | 天羽りりか → 小牧七菜 |
-| [第 10 页](directory/0010.md) | 小暮カレン → 伊東沙蘭 |
-| [第 11 页](directory/0011.md) | 伊東ちなみ → 月雲よる |
-| [第 12 页](directory/0012.md) | 雲母そら → Ashby Winter |
-| [第 13 页](directory/0013.md) | Ashley Lane → RARA |
-| [第 14 页](directory/0014.md) | Rebecca Volpetti → わか菜ほの |
+| [第 3 页](directory/0003.md) | 二代目乱田舞 → 弘前綾香 |
+| [第 4 页](directory/0004.md) | 弘中優 → 堀田真央 |
+| [第 5 页](directory/0005.md) | 葵百合香 → 米倉穂香 |
+| [第 6 页](directory/0006.md) | 糸井瑠花 → 日向うみ |
+| [第 7 页](directory/0007.md) | 日向かえで → 辻さくら |
+| [第 8 页](directory/0008.md) | 辻みいな → 天音ミシェル |
+| [第 9 页](directory/0009.md) | 天音りおん → 小梅えな |
+| [第 10 页](directory/0010.md) | 小牧七菜 → 伊東紅 |
+| [第 11 页](directory/0011.md) | 伊東沙蘭 → 月野ゆりね |
+| [第 12 页](directory/0012.md) | 月雲よる → Ariana Van X |
+| [第 13 页](directory/0013.md) | Ashby Winter → Rae Lil Black |
+| [第 14 页](directory/0014.md) | RARA → わか菜ほの |
 
 [返回仓库说明](README.md)
 
