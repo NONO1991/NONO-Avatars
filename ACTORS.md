@@ -1,7 +1,7 @@
 <!-- NONO-ACTOR-DIRECTORY:1 -->
 # 演员姓名目录
 
-2,080 个演员姓名 · 2,233 张头像 · 3 个分享集合
+2,081 个演员姓名 · 2,234 张头像 · 3 个分享集合
 
 按演员姓名排序，选择姓名所在范围，再点击分享编号查看图片。不同分享编号及同名头像分别保留。
 
@@ -13,14 +13,14 @@
 | [第 4 页](directory/0004.md) | 弘中優 → 堀田真央 |
 | [第 5 页](directory/0005.md) | 葵百合香 → 弥みいさ |
 | [第 6 页](directory/0006.md) | 米倉穂香 → 日下部加奈 |
-| [第 7 页](directory/0007.md) | 日向由奈 → 辻本りょう |
-| [第 8 页](directory/0008.md) | 辻井美穂 → 天希ユリナ |
-| [第 9 页](directory/0009.md) | 天野花乃 → 小笠原菜乃 |
-| [第 10 页](directory/0010.md) | 小林真梨香 → 一ノ瀬アメリ |
-| [第 11 页](directory/0011.md) | 一ノ瀬あやめ → 月乃ルナ |
-| [第 12 页](directory/0012.md) | 月野江すい → Angelika Grays |
-| [第 13 页](directory/0013.md) | Angie Faith → Nicole Ari |
-| [第 14 页](directory/0014.md) | Nicole Murkovski → わか菜ほの |
+| [第 7 页](directory/0007.md) | 日向由奈 → 辻本杏 |
+| [第 8 页](directory/0008.md) | 辻本りょう → 天使もえ |
+| [第 9 页](directory/0009.md) | 天希ユリナ → 小栗操 |
+| [第 10 页](directory/0010.md) | 小笠原菜乃 → 一ノ瀬あおい |
+| [第 11 页](directory/0011.md) | 一ノ瀬アメリ → 月乃ひな |
+| [第 12 页](directory/0012.md) | 月乃ルナ → Angelica Heart |
+| [第 13 页](directory/0013.md) | Angelika Grays → Nia |
+| [第 14 页](directory/0014.md) | Nicole Ari → わか菜ほの |
 
 [返回仓库说明](README.md)
 
